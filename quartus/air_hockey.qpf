@@ -1,0 +1,3 @@
+QUARTUS_VERSION = "23.1std"
+PROJECT_REVISION = "air_hockey"
+PROJECT_REVISION = "air_hockey_demo"

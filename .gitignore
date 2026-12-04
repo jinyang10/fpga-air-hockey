@@ -1,0 +1,4 @@
+sim/output/
+db/
+incremental_db/
+*.qws

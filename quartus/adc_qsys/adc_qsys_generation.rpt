@@ -1,0 +1,19 @@
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate C:\Users\Peter\Documents\EECS3216_Air_Hockey_Joystick_v2\EECS3216_Air_Hockey\quartus\adc_qsys.qsys --synthesis=VERILOG --output-directory=C:\Users\Peter\Documents\EECS3216_Air_Hockey_Joystick_v2\EECS3216_Air_Hockey\quartus\adc_qsys\synthesis --family="MAX 10" --part=10M50DAF484C7G
+Progress: Loading quartus/adc_qsys.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 24.1]
+Progress: Parameterizing module clk_0
+Progress: Adding modular_adc_0 [altera_modular_adc 24.1]
+Progress: Parameterizing module modular_adc_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: adc_qsys: Generating "adc_qsys" for QUARTUS_SYNTH
+Info: modular_adc_0: "adc_qsys" instantiated altera_modular_adc "modular_adc_0"
+Info: rst_controller: "adc_qsys" instantiated altera_reset_controller "rst_controller"
+Info: control_internal: "modular_adc_0" instantiated altera_modular_adc_control "control_internal"
+Info: adc_qsys: Done "adc_qsys" with 4 modules, 12 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis
