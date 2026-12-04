@@ -35,8 +35,8 @@ Each subsystem had one owner. Modules were wired together in `air_hockey_core.v`
 |---|---|
 | Joystick ADC interface | `adc_capture`, `joystick_paddle`, `button_debounce`, ADC and PLL IP setup |
 | VGA timing, renderer and displays | `vga_timing`, `vga_renderer`, `vga_text`, `hex7seg` |
-| Puck physics, collision and scoring | `puck_physics` (with `paddle_hit`), `scoreboard` |
-| Opponent and game FSMs, integration | `opponent_fsm`, `game_fsm`, `goal_effect`, `air_hockey_core`, `de10_lite_top` |
+| Puck physics, collision and scoring | `puck_physics` (with `paddle_hit`), `scoreboard`, `goal_effect` |
+| Opponent and game FSMs, integration | `opponent_fsm`, `game_fsm`, `air_hockey_core`, `de10_lite_top` |
 
 **AI assistance:** we used Claude (Anthropic) during development to draft, debug and simplify parts of the HDL and testbenches. Each owner reviewed, tested and revised their modules, and the group integrated and tested everything on the board. In the physics module, the original circular collision check missed the 50 MHz timing constraint by 5.6 ns, so it was replaced with the bounding-box test that is used now.
 
