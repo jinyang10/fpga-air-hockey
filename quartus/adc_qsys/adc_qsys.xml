@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <deploy
  date="2026.11.30.14:28:46"
- outputDirectory="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/">
+ outputDirectory="<project>/quartus/adc_qsys/">
  <perimeter>
   <parameter
      name="AUTO_GENERATION_ID"
@@ -170,57 +170,57 @@
   <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
   <generatedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/adc_qsys.v"
+       path="<project>/quartus/adc_qsys/synthesis/adc_qsys.v"
        type="VERILOG" />
   </generatedFiles>
   <childGeneratedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v"
        type="VERILOG" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
        type="VERILOG"
        attributes="TOP_LEVEL_FILE" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
        type="SDC"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.sdc"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.sdc"
        type="SDC"
        attributes="" />
   </childGeneratedFiles>
   <sourceFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys.qsys" />
+       path="<project>/quartus/adc_qsys.qsys" />
   </sourceFiles>
   <childSourceFiles>
    <file
@@ -483,36 +483,36 @@
   <parameter name="seq_order_slot_53" value="30" />
   <generatedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v"
        type="VERILOG" />
   </generatedFiles>
   <childGeneratedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
        type="VERILOG"
        attributes="TOP_LEVEL_FILE" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
        type="SDC"
        attributes="" />
   </childGeneratedFiles>
@@ -554,15 +554,15 @@
    name="altera_reset_controller">
   <generatedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.sdc"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.sdc"
        type="SDC"
        attributes="" />
   </generatedFiles>
@@ -616,31 +616,31 @@
   <parameter name="tsclksel" value="1" />
   <generatedFiles>
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v"
        type="VERILOG"
        attributes="TOP_LEVEL_FILE" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v"
        type="VERILOG"
        attributes="" />
    <file
-       path="C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
+       path="<project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.sdc"
        type="SDC"
        attributes="" />
   </generatedFiles>

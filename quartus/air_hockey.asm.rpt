@@ -10,7 +10,7 @@ Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
   2. Assembler Summary
   3. Assembler Settings
   4. Assembler Generated Files
-  5. Assembler Device Options: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.sof
+  5. Assembler Device Options: <project>/quartus/air_hockey.sof
   6. Assembler Messages
 
 
@@ -58,12 +58,12 @@ on the Quartus Prime software download page.
 +-----------------------------------------------------------------------------------------------------+
 ; File Name                                                                                           ;
 +-----------------------------------------------------------------------------------------------------+
-; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.sof ;
+; <project>/quartus/air_hockey.sof ;
 +-----------------------------------------------------------------------------------------------------+
 
 
 +-------------------------------------------------------------------------------------------------------------------------------+
-; Assembler Device Options: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.sof ;
+; Assembler Device Options: <project>/quartus/air_hockey.sof ;
 +----------------+--------------------------------------------------------------------------------------------------------------+
 ; Option         ; Setting                                                                                                      ;
 +----------------+--------------------------------------------------------------------------------------------------------------+

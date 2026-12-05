@@ -229,37 +229,37 @@ on the Quartus Prime software download page.
 +------------------------------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+
 ; File Name with User-Entered Path                                       ; Used in Netlist ; File Type                    ; File Name with Absolute Path                                                                                                                                ; Library  ;
 +------------------------------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+
-; ../ip/adc_pll/adc_pll.v                                                ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/ip/adc_pll/adc_pll.v                                                           ;          ;
-; adc_qsys/synthesis/adc_qsys.v                                          ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/adc_qsys.v                                          ; adc_qsys ;
-; adc_qsys/synthesis/submodules/altera_reset_controller.v                ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v                ; adc_qsys ;
-; adc_qsys/synthesis/submodules/altera_reset_synchronizer.v              ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v              ; adc_qsys ;
-; adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v                 ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v                 ; adc_qsys ;
-; adc_qsys/synthesis/submodules/altera_modular_adc_control.v             ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v             ; adc_qsys ;
-; adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v   ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v   ; adc_qsys ;
-; adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v         ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v         ; adc_qsys ;
-; adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v          ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v          ; adc_qsys ;
-; adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v ; adc_qsys ;
-; adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v       ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v       ; adc_qsys ;
-; ../rtl/adc_capture.v                                                   ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/adc_capture.v                                                              ;          ;
-; ../rtl/air_hockey_core.v                                               ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v                                                          ;          ;
-; ../rtl/button_debounce.v                                               ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/button_debounce.v                                                          ;          ;
-; ../rtl/de10_lite_top.v                                                 ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v                                                            ;          ;
-; ../rtl/game_fsm.v                                                      ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/game_fsm.v                                                                 ;          ;
-; ../rtl/goal_effect.v                                                   ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/goal_effect.v                                                              ;          ;
-; ../rtl/hex7seg.v                                                       ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/hex7seg.v                                                                  ;          ;
-; ../rtl/joystick_paddle.v                                               ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/joystick_paddle.v                                                          ;          ;
-; ../rtl/opponent_fsm.v                                                  ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/opponent_fsm.v                                                             ;          ;
-; ../rtl/puck_physics.v                                                  ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/puck_physics.v                                                             ;          ;
-; ../rtl/scoreboard.v                                                    ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/scoreboard.v                                                               ;          ;
-; ../rtl/vga_renderer.v                                                  ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_renderer.v                                                             ;          ;
-; ../rtl/vga_text.v                                                      ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v                                                                 ;          ;
-; ../rtl/vga_timing.v                                                    ; yes             ; User Verilog HDL File        ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_timing.v                                                               ;          ;
+; ../ip/adc_pll/adc_pll.v                                                ; yes             ; User Verilog HDL File        ; <project>/ip/adc_pll/adc_pll.v                                                           ;          ;
+; adc_qsys/synthesis/adc_qsys.v                                          ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/adc_qsys.v                                          ; adc_qsys ;
+; adc_qsys/synthesis/submodules/altera_reset_controller.v                ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v                ; adc_qsys ;
+; adc_qsys/synthesis/submodules/altera_reset_synchronizer.v              ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v              ; adc_qsys ;
+; adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v                 ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v                 ; adc_qsys ;
+; adc_qsys/synthesis/submodules/altera_modular_adc_control.v             ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v             ; adc_qsys ;
+; adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v   ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v   ; adc_qsys ;
+; adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v         ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v         ; adc_qsys ;
+; adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v          ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v          ; adc_qsys ;
+; adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v ; adc_qsys ;
+; adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v       ; yes             ; User Verilog HDL File        ; <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v       ; adc_qsys ;
+; ../rtl/adc_capture.v                                                   ; yes             ; User Verilog HDL File        ; <project>/rtl/adc_capture.v                                                              ;          ;
+; ../rtl/air_hockey_core.v                                               ; yes             ; User Verilog HDL File        ; <project>/rtl/air_hockey_core.v                                                          ;          ;
+; ../rtl/button_debounce.v                                               ; yes             ; User Verilog HDL File        ; <project>/rtl/button_debounce.v                                                          ;          ;
+; ../rtl/de10_lite_top.v                                                 ; yes             ; User Verilog HDL File        ; <project>/rtl/de10_lite_top.v                                                            ;          ;
+; ../rtl/game_fsm.v                                                      ; yes             ; User Verilog HDL File        ; <project>/rtl/game_fsm.v                                                                 ;          ;
+; ../rtl/goal_effect.v                                                   ; yes             ; User Verilog HDL File        ; <project>/rtl/goal_effect.v                                                              ;          ;
+; ../rtl/hex7seg.v                                                       ; yes             ; User Verilog HDL File        ; <project>/rtl/hex7seg.v                                                                  ;          ;
+; ../rtl/joystick_paddle.v                                               ; yes             ; User Verilog HDL File        ; <project>/rtl/joystick_paddle.v                                                          ;          ;
+; ../rtl/opponent_fsm.v                                                  ; yes             ; User Verilog HDL File        ; <project>/rtl/opponent_fsm.v                                                             ;          ;
+; ../rtl/puck_physics.v                                                  ; yes             ; User Verilog HDL File        ; <project>/rtl/puck_physics.v                                                             ;          ;
+; ../rtl/scoreboard.v                                                    ; yes             ; User Verilog HDL File        ; <project>/rtl/scoreboard.v                                                               ;          ;
+; ../rtl/vga_renderer.v                                                  ; yes             ; User Verilog HDL File        ; <project>/rtl/vga_renderer.v                                                             ;          ;
+; ../rtl/vga_text.v                                                      ; yes             ; User Verilog HDL File        ; <project>/rtl/vga_text.v                                                                 ;          ;
+; ../rtl/vga_timing.v                                                    ; yes             ; User Verilog HDL File        ; <project>/rtl/vga_timing.v                                                               ;          ;
 ; altpll.tdf                                                             ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/altpll.tdf                                                                                        ;          ;
 ; aglobal241.inc                                                         ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/aglobal241.inc                                                                                    ;          ;
 ; stratix_pll.inc                                                        ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/stratix_pll.inc                                                                                   ;          ;
 ; stratixii_pll.inc                                                      ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/stratixii_pll.inc                                                                                 ;          ;
 ; cycloneii_pll.inc                                                      ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/cycloneii_pll.inc                                                                                 ;          ;
-; db/adc_pll_altpll.v                                                    ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/adc_pll_altpll.v                                                    ;          ;
+; db/adc_pll_altpll.v                                                    ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/adc_pll_altpll.v                                                    ;          ;
 ; altera_std_synchronizer.v                                              ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/altera_std_synchronizer.v                                                                         ;          ;
 ; scfifo.tdf                                                             ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/scfifo.tdf                                                                                        ;          ;
 ; a_regfifo.inc                                                          ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/a_regfifo.inc                                                                                     ;          ;
@@ -267,27 +267,27 @@ on the Quartus Prime software download page.
 ; a_i2fifo.inc                                                           ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/a_i2fifo.inc                                                                                      ;          ;
 ; a_fffifo.inc                                                           ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/a_fffifo.inc                                                                                      ;          ;
 ; a_f2fifo.inc                                                           ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/a_f2fifo.inc                                                                                      ;          ;
-; db/scfifo_ds61.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/scfifo_ds61.tdf                                                     ;          ;
-; db/a_dpfifo_3o41.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_dpfifo_3o41.tdf                                                   ;          ;
-; db/a_fefifo_c6e.tdf                                                    ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_fefifo_c6e.tdf                                                    ;          ;
-; db/cntr_337.tdf                                                        ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/cntr_337.tdf                                                        ;          ;
-; db/altsyncram_rqn1.tdf                                                 ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf                                                 ;          ;
-; db/cntr_n2b.tdf                                                        ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/cntr_n2b.tdf                                                        ;          ;
+; db/scfifo_ds61.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/scfifo_ds61.tdf                                                     ;          ;
+; db/a_dpfifo_3o41.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/a_dpfifo_3o41.tdf                                                   ;          ;
+; db/a_fefifo_c6e.tdf                                                    ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/a_fefifo_c6e.tdf                                                    ;          ;
+; db/cntr_337.tdf                                                        ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/cntr_337.tdf                                                        ;          ;
+; db/altsyncram_rqn1.tdf                                                 ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/altsyncram_rqn1.tdf                                                 ;          ;
+; db/cntr_n2b.tdf                                                        ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/cntr_n2b.tdf                                                        ;          ;
 ; lpm_divide.tdf                                                         ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/lpm_divide.tdf                                                                                    ;          ;
 ; abs_divider.inc                                                        ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/abs_divider.inc                                                                                   ;          ;
 ; sign_div_unsign.inc                                                    ; yes             ; Megafunction                 ; c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/sign_div_unsign.inc                                                                               ;          ;
-; db/lpm_divide_jtl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_jtl.tdf                                                  ;          ;
-; db/sign_div_unsign_llh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_llh.tdf                                             ;          ;
-; db/alt_u_div_khe.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_khe.tdf                                                   ;          ;
-; db/add_sub_t3c.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/add_sub_t3c.tdf                                                     ;          ;
-; db/add_sub_u3c.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/add_sub_u3c.tdf                                                     ;          ;
-; db/lpm_divide_mll.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_mll.tdf                                                  ;          ;
-; db/lpm_divide_4sl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_4sl.tdf                                                  ;          ;
-; db/sign_div_unsign_6kh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_6kh.tdf                                             ;          ;
-; db/alt_u_div_mee.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_mee.tdf                                                   ;          ;
-; db/lpm_divide_gtl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_gtl.tdf                                                  ;          ;
-; db/sign_div_unsign_ilh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_ilh.tdf                                             ;          ;
-; db/alt_u_div_ehe.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_ehe.tdf                                                   ;          ;
+; db/lpm_divide_jtl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/lpm_divide_jtl.tdf                                                  ;          ;
+; db/sign_div_unsign_llh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/sign_div_unsign_llh.tdf                                             ;          ;
+; db/alt_u_div_khe.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/alt_u_div_khe.tdf                                                   ;          ;
+; db/add_sub_t3c.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/add_sub_t3c.tdf                                                     ;          ;
+; db/add_sub_u3c.tdf                                                     ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/add_sub_u3c.tdf                                                     ;          ;
+; db/lpm_divide_mll.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/lpm_divide_mll.tdf                                                  ;          ;
+; db/lpm_divide_4sl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/lpm_divide_4sl.tdf                                                  ;          ;
+; db/sign_div_unsign_6kh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/sign_div_unsign_6kh.tdf                                             ;          ;
+; db/alt_u_div_mee.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/alt_u_div_mee.tdf                                                   ;          ;
+; db/lpm_divide_gtl.tdf                                                  ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/lpm_divide_gtl.tdf                                                  ;          ;
+; db/sign_div_unsign_ilh.tdf                                             ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/sign_div_unsign_ilh.tdf                                             ;          ;
+; db/alt_u_div_ehe.tdf                                                   ; yes             ; Auto-Generated Megafunction  ; <project>/quartus/db/alt_u_div_ehe.tdf                                                   ;          ;
 +------------------------------------------------------------------------+-----------------+------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+----------+
 
 
@@ -1740,66 +1740,66 @@ Info: Running Quartus Prime Analysis & Synthesis
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off air_hockey -c air_hockey
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 6 of the 6 processors detected
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/ip/adc_pll/adc_pll.v
-    Info (12023): Found entity 1: adc_pll File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/ip/adc_pll/adc_pll.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/ip/adc_pll/adc_pll.v
+    Info (12023): Found entity 1: adc_pll File: <project>/ip/adc_pll/adc_pll.v Line: 8
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/adc_qsys.v
-    Info (12023): Found entity 1: adc_qsys File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/adc_qsys.v Line: 6
+    Info (12023): Found entity 1: adc_qsys File: <project>/quartus/adc_qsys/synthesis/adc_qsys.v Line: 6
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/altera_reset_controller.v
-    Info (12023): Found entity 1: altera_reset_controller File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 42
+    Info (12023): Found entity 1: altera_reset_controller File: <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 42
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/altera_reset_synchronizer.v
-    Info (12023): Found entity 1: altera_reset_synchronizer File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v Line: 24
+    Info (12023): Found entity 1: altera_reset_synchronizer File: <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_synchronizer.v Line: 24
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v
-    Info (12023): Found entity 1: adc_qsys_modular_adc_0 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v Line: 9
+    Info (12023): Found entity 1: adc_qsys_modular_adc_0 File: <project>/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v Line: 9
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/altera_modular_adc_control.v
-    Info (12023): Found entity 1: altera_modular_adc_control File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 18
+    Info (12023): Found entity 1: altera_modular_adc_control File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 18
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v
-    Info (12023): Found entity 1: altera_modular_adc_control_avrg_fifo File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 53
+    Info (12023): Found entity 1: altera_modular_adc_control_avrg_fifo File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 53
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v
-    Info (12023): Found entity 1: altera_modular_adc_control_fsm File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 18
+    Info (12023): Found entity 1: altera_modular_adc_control_fsm File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 18
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v
-    Info (12023): Found entity 1: chsel_code_converter_sw_to_hw File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v Line: 32
+    Info (12023): Found entity 1: chsel_code_converter_sw_to_hw File: <project>/quartus/adc_qsys/synthesis/submodules/chsel_code_converter_sw_to_hw.v Line: 32
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v
-    Info (12023): Found entity 1: fiftyfivenm_adcblock_primitive_wrapper File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v Line: 37
+    Info (12023): Found entity 1: fiftyfivenm_adcblock_primitive_wrapper File: <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_primitive_wrapper.v Line: 37
 Info (12021): Found 1 design units, including 1 entities, in source file adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v
-    Info (12023): Found entity 1: fiftyfivenm_adcblock_top_wrapper File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 31
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/adc_capture.v
-    Info (12023): Found entity 1: adc_capture File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/adc_capture.v Line: 3
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/air_hockey_core.v
-    Info (12023): Found entity 1: air_hockey_core File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/button_debounce.v
-    Info (12023): Found entity 1: button_debounce File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/button_debounce.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/de10_lite_top.v
-    Info (12023): Found entity 1: de10_lite_top File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 3
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/game_fsm.v
-    Info (12023): Found entity 1: game_fsm File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/game_fsm.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/goal_effect.v
-    Info (12023): Found entity 1: goal_effect File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/goal_effect.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/hex7seg.v
-    Info (12023): Found entity 1: hex7seg File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/hex7seg.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/joystick_paddle.v
-    Info (12023): Found entity 1: joystick_paddle File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/joystick_paddle.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/opponent_fsm.v
-    Info (12023): Found entity 1: opponent_fsm File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/opponent_fsm.v Line: 2
-Info (12021): Found 2 design units, including 2 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/puck_physics.v
-    Info (12023): Found entity 1: puck_physics File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/puck_physics.v Line: 2
-    Info (12023): Found entity 2: paddle_hit File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/puck_physics.v Line: 102
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/scoreboard.v
-    Info (12023): Found entity 1: scoreboard File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/scoreboard.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/vga_renderer.v
-    Info (12023): Found entity 1: vga_renderer File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_renderer.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/vga_text.v
-    Info (12023): Found entity 1: vga_text File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 2
-Info (12021): Found 1 design units, including 1 entities, in source file /users/peter/documents/eecs3216_air_hockey_joystick_v2/eecs3216_air_hockey/rtl/vga_timing.v
-    Info (12023): Found entity 1: vga_timing File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_timing.v Line: 3
+    Info (12023): Found entity 1: fiftyfivenm_adcblock_top_wrapper File: <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 31
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/adc_capture.v
+    Info (12023): Found entity 1: adc_capture File: <project>/rtl/adc_capture.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/air_hockey_core.v
+    Info (12023): Found entity 1: air_hockey_core File: <project>/rtl/air_hockey_core.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/button_debounce.v
+    Info (12023): Found entity 1: button_debounce File: <project>/rtl/button_debounce.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/de10_lite_top.v
+    Info (12023): Found entity 1: de10_lite_top File: <project>/rtl/de10_lite_top.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/game_fsm.v
+    Info (12023): Found entity 1: game_fsm File: <project>/rtl/game_fsm.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/goal_effect.v
+    Info (12023): Found entity 1: goal_effect File: <project>/rtl/goal_effect.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/hex7seg.v
+    Info (12023): Found entity 1: hex7seg File: <project>/rtl/hex7seg.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/joystick_paddle.v
+    Info (12023): Found entity 1: joystick_paddle File: <project>/rtl/joystick_paddle.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/opponent_fsm.v
+    Info (12023): Found entity 1: opponent_fsm File: <project>/rtl/opponent_fsm.v Line: 2
+Info (12021): Found 2 design units, including 2 entities, in source file <project>/rtl/puck_physics.v
+    Info (12023): Found entity 1: puck_physics File: <project>/rtl/puck_physics.v Line: 2
+    Info (12023): Found entity 2: paddle_hit File: <project>/rtl/puck_physics.v Line: 102
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/scoreboard.v
+    Info (12023): Found entity 1: scoreboard File: <project>/rtl/scoreboard.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/vga_renderer.v
+    Info (12023): Found entity 1: vga_renderer File: <project>/rtl/vga_renderer.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/vga_text.v
+    Info (12023): Found entity 1: vga_text File: <project>/rtl/vga_text.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file <project>/rtl/vga_timing.v
+    Info (12023): Found entity 1: vga_timing File: <project>/rtl/vga_timing.v Line: 3
 Info (12127): Elaborating entity "de10_lite_top" for the top level hierarchy
-Info (12128): Elaborating entity "button_debounce" for hierarchy "button_debounce:u_button" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 21
-Info (12128): Elaborating entity "vga_timing" for hierarchy "vga_timing:u_vga" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 30
-Warning (10230): Verilog HDL assignment warning at vga_timing.v(11): truncated value with size 32 to match size of target (10) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_timing.v Line: 11
-Info (12128): Elaborating entity "adc_capture" for hierarchy "adc_capture:u_capture" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 51
-Info (12128): Elaborating entity "adc_pll" for hierarchy "adc_pll:u_adc_pll" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 59
-Info (12128): Elaborating entity "altpll" for hierarchy "adc_pll:u_adc_pll|altpll:altpll_component" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/ip/adc_pll/adc_pll.v Line: 22
-Info (12130): Elaborated megafunction instantiation "adc_pll:u_adc_pll|altpll:altpll_component" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/ip/adc_pll/adc_pll.v Line: 22
-Info (12133): Instantiated megafunction "adc_pll:u_adc_pll|altpll:altpll_component" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/ip/adc_pll/adc_pll.v Line: 22
+Info (12128): Elaborating entity "button_debounce" for hierarchy "button_debounce:u_button" File: <project>/rtl/de10_lite_top.v Line: 21
+Info (12128): Elaborating entity "vga_timing" for hierarchy "vga_timing:u_vga" File: <project>/rtl/de10_lite_top.v Line: 30
+Warning (10230): Verilog HDL assignment warning at vga_timing.v(11): truncated value with size 32 to match size of target (10) File: <project>/rtl/vga_timing.v Line: 11
+Info (12128): Elaborating entity "adc_capture" for hierarchy "adc_capture:u_capture" File: <project>/rtl/de10_lite_top.v Line: 51
+Info (12128): Elaborating entity "adc_pll" for hierarchy "adc_pll:u_adc_pll" File: <project>/rtl/de10_lite_top.v Line: 59
+Info (12128): Elaborating entity "altpll" for hierarchy "adc_pll:u_adc_pll|altpll:altpll_component" File: <project>/ip/adc_pll/adc_pll.v Line: 22
+Info (12130): Elaborated megafunction instantiation "adc_pll:u_adc_pll|altpll:altpll_component" File: <project>/ip/adc_pll/adc_pll.v Line: 22
+Info (12133): Instantiated megafunction "adc_pll:u_adc_pll|altpll:altpll_component" with the following parameter: File: <project>/ip/adc_pll/adc_pll.v Line: 22
     Info (12134): Parameter "bandwidth_type" = "AUTO"
     Info (12134): Parameter "clk0_divide_by" = "1"
     Info (12134): Parameter "clk0_duty_cycle" = "50"
@@ -1823,21 +1823,21 @@ Info (12133): Instantiated megafunction "adc_pll:u_adc_pll|altpll:altpll_compone
     Info (12134): Parameter "self_reset_on_loss_lock" = "OFF"
     Info (12134): Parameter "width_clock" = "5"
 Info (12021): Found 1 design units, including 1 entities, in source file db/adc_pll_altpll.v
-    Info (12023): Found entity 1: adc_pll_altpll File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/adc_pll_altpll.v Line: 31
+    Info (12023): Found entity 1: adc_pll_altpll File: <project>/quartus/db/adc_pll_altpll.v Line: 31
 Info (12128): Elaborating entity "adc_pll_altpll" for hierarchy "adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated" File: c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/altpll.tdf Line: 898
-Info (12128): Elaborating entity "adc_qsys" for hierarchy "adc_qsys:u_adc" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 76
-Info (12128): Elaborating entity "adc_qsys_modular_adc_0" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/adc_qsys.v Line: 42
-Info (12128): Elaborating entity "altera_modular_adc_control" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v Line: 92
-Info (12128): Elaborating entity "altera_modular_adc_control_fsm" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 108
-Warning (10036): Verilog HDL or VHDL warning at altera_modular_adc_control_fsm.v(70): object "sync_ctrl_state_nxt" assigned a value but never read File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 70
-Info (12128): Elaborating entity "altera_std_synchronizer" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
-Info (12130): Elaborated megafunction instantiation "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
-Info (12133): Instantiated megafunction "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
+Info (12128): Elaborating entity "adc_qsys" for hierarchy "adc_qsys:u_adc" File: <project>/rtl/de10_lite_top.v Line: 76
+Info (12128): Elaborating entity "adc_qsys_modular_adc_0" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0" File: <project>/quartus/adc_qsys/synthesis/adc_qsys.v Line: 42
+Info (12128): Elaborating entity "altera_modular_adc_control" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal" File: <project>/quartus/adc_qsys/synthesis/submodules/adc_qsys_modular_adc_0.v Line: 92
+Info (12128): Elaborating entity "altera_modular_adc_control_fsm" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 108
+Warning (10036): Verilog HDL or VHDL warning at altera_modular_adc_control_fsm.v(70): object "sync_ctrl_state_nxt" assigned a value but never read File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 70
+Info (12128): Elaborating entity "altera_std_synchronizer" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
+Info (12130): Elaborated megafunction instantiation "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
+Info (12133): Instantiated megafunction "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_std_synchronizer:u_clk_dft_synchronizer" with the following parameter: File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 156
     Info (12134): Parameter "depth" = "2"
-Info (12128): Elaborating entity "altera_modular_adc_control_avrg_fifo" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 955
-Info (12128): Elaborating entity "scfifo" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
-Info (12130): Elaborated megafunction instantiation "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
-Info (12133): Instantiated megafunction "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
+Info (12128): Elaborating entity "altera_modular_adc_control_avrg_fifo" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_fsm.v Line: 955
+Info (12128): Elaborating entity "scfifo" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
+Info (12130): Elaborated megafunction instantiation "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
+Info (12133): Instantiated megafunction "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component" with the following parameter: File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control_avrg_fifo.v Line: 91
     Info (12134): Parameter "add_ram_output_register" = "OFF"
     Info (12134): Parameter "intended_device_family" = "MAX 10"
     Info (12134): Parameter "lpm_hint" = "RAM_BLOCK_TYPE=M9K"
@@ -1850,149 +1850,149 @@ Info (12133): Instantiated megafunction "adc_qsys:u_adc|adc_qsys_modular_adc_0:m
     Info (12134): Parameter "underflow_checking" = "ON"
     Info (12134): Parameter "use_eab" = "ON"
 Info (12021): Found 1 design units, including 1 entities, in source file db/scfifo_ds61.tdf
-    Info (12023): Found entity 1: scfifo_ds61 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/scfifo_ds61.tdf Line: 25
+    Info (12023): Found entity 1: scfifo_ds61 File: <project>/quartus/db/scfifo_ds61.tdf Line: 25
 Info (12128): Elaborating entity "scfifo_ds61" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated" File: c:/intelfpga_lite/24.1std/quartus/libraries/megafunctions/scfifo.tdf Line: 300
 Info (12021): Found 1 design units, including 1 entities, in source file db/a_dpfifo_3o41.tdf
-    Info (12023): Found entity 1: a_dpfifo_3o41 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_dpfifo_3o41.tdf Line: 29
-Info (12128): Elaborating entity "a_dpfifo_3o41" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/scfifo_ds61.tdf Line: 37
+    Info (12023): Found entity 1: a_dpfifo_3o41 File: <project>/quartus/db/a_dpfifo_3o41.tdf Line: 29
+Info (12128): Elaborating entity "a_dpfifo_3o41" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo" File: <project>/quartus/db/scfifo_ds61.tdf Line: 37
 Info (12021): Found 1 design units, including 1 entities, in source file db/a_fefifo_c6e.tdf
-    Info (12023): Found entity 1: a_fefifo_c6e File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_fefifo_c6e.tdf Line: 25
-Info (12128): Elaborating entity "a_fefifo_c6e" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|a_fefifo_c6e:fifo_state" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_dpfifo_3o41.tdf Line: 41
+    Info (12023): Found entity 1: a_fefifo_c6e File: <project>/quartus/db/a_fefifo_c6e.tdf Line: 25
+Info (12128): Elaborating entity "a_fefifo_c6e" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|a_fefifo_c6e:fifo_state" File: <project>/quartus/db/a_dpfifo_3o41.tdf Line: 41
 Info (12021): Found 1 design units, including 1 entities, in source file db/cntr_337.tdf
-    Info (12023): Found entity 1: cntr_337 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/cntr_337.tdf Line: 26
-Info (12128): Elaborating entity "cntr_337" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|a_fefifo_c6e:fifo_state|cntr_337:count_usedw" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_fefifo_c6e.tdf Line: 38
+    Info (12023): Found entity 1: cntr_337 File: <project>/quartus/db/cntr_337.tdf Line: 26
+Info (12128): Elaborating entity "cntr_337" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|a_fefifo_c6e:fifo_state|cntr_337:count_usedw" File: <project>/quartus/db/a_fefifo_c6e.tdf Line: 38
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_rqn1.tdf
-    Info (12023): Found entity 1: altsyncram_rqn1 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 28
-Info (12128): Elaborating entity "altsyncram_rqn1" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_dpfifo_3o41.tdf Line: 42
+    Info (12023): Found entity 1: altsyncram_rqn1 File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 28
+Info (12128): Elaborating entity "altsyncram_rqn1" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram" File: <project>/quartus/db/a_dpfifo_3o41.tdf Line: 42
 Info (12021): Found 1 design units, including 1 entities, in source file db/cntr_n2b.tdf
-    Info (12023): Found entity 1: cntr_n2b File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/cntr_n2b.tdf Line: 26
-Info (12128): Elaborating entity "cntr_n2b" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|cntr_n2b:rd_ptr_count" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/a_dpfifo_3o41.tdf Line: 43
-Info (12128): Elaborating entity "fiftyfivenm_adcblock_top_wrapper" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 152
-Info (12128): Elaborating entity "chsel_code_converter_sw_to_hw" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst|chsel_code_converter_sw_to_hw:decoder" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 173
-Info (12128): Elaborating entity "fiftyfivenm_adcblock_primitive_wrapper" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst|fiftyfivenm_adcblock_primitive_wrapper:adcblock_instance" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 191
-Info (12128): Elaborating entity "altera_reset_controller" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/adc_qsys.v Line: 105
-Info (12128): Elaborating entity "altera_reset_synchronizer" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller|altera_reset_synchronizer:alt_rst_sync_uq1" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 208
-Info (12128): Elaborating entity "altera_reset_synchronizer" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller|altera_reset_synchronizer:alt_rst_req_sync_uq1" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 220
-Info (12128): Elaborating entity "air_hockey_core" for hierarchy "air_hockey_core:u_core" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 114
-Info (12128): Elaborating entity "game_fsm" for hierarchy "air_hockey_core:u_core|game_fsm:u_game" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 30
-Info (12128): Elaborating entity "scoreboard" for hierarchy "air_hockey_core:u_core|scoreboard:u_scores" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 35
-Info (12128): Elaborating entity "goal_effect" for hierarchy "air_hockey_core:u_core|goal_effect:u_goal_effect" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 40
-Info (12128): Elaborating entity "joystick_paddle" for hierarchy "air_hockey_core:u_core|joystick_paddle:u_player" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 47
-Info (12128): Elaborating entity "opponent_fsm" for hierarchy "air_hockey_core:u_core|opponent_fsm:u_cpu" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 53
-Info (12128): Elaborating entity "puck_physics" for hierarchy "air_hockey_core:u_core|puck_physics:u_puck" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/air_hockey_core.v Line: 60
-Info (12128): Elaborating entity "paddle_hit" for hierarchy "air_hockey_core:u_core|puck_physics:u_puck|paddle_hit:u_player_hit" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/puck_physics.v Line: 32
-Info (12128): Elaborating entity "vga_renderer" for hierarchy "vga_renderer:u_renderer" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 122
-Info (12128): Elaborating entity "vga_text" for hierarchy "vga_renderer:u_renderer|vga_text:u_title" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_renderer.v Line: 28
-Warning (10230): Verilog HDL assignment warning at vga_text.v(9): truncated value with size 32 to match size of target (10) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 9
-Warning (10230): Verilog HDL assignment warning at vga_text.v(10): truncated value with size 32 to match size of target (10) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 10
-Warning (10230): Verilog HDL assignment warning at vga_text.v(11): truncated value with size 10 to match size of target (5) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 11
-Warning (10230): Verilog HDL assignment warning at vga_text.v(12): truncated value with size 10 to match size of target (4) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-Warning (10230): Verilog HDL assignment warning at vga_text.v(13): truncated value with size 10 to match size of target (3) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
-Info (10264): Verilog HDL Case Statement information at vga_text.v(72): all case item expressions in this case statement are onehot File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 72
-Info (12128): Elaborating entity "vga_text" for hierarchy "vga_renderer:u_renderer|vga_text:u_subtitle" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_renderer.v Line: 31
-Warning (10230): Verilog HDL assignment warning at vga_text.v(9): truncated value with size 32 to match size of target (10) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 9
-Warning (10230): Verilog HDL assignment warning at vga_text.v(10): truncated value with size 32 to match size of target (10) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 10
-Warning (10230): Verilog HDL assignment warning at vga_text.v(11): truncated value with size 10 to match size of target (5) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 11
-Warning (10230): Verilog HDL assignment warning at vga_text.v(12): truncated value with size 10 to match size of target (4) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-Warning (10230): Verilog HDL assignment warning at vga_text.v(13): truncated value with size 10 to match size of target (3) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
-Info (10264): Verilog HDL Case Statement information at vga_text.v(72): all case item expressions in this case statement are onehot File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 72
-Info (12128): Elaborating entity "hex7seg" for hierarchy "hex7seg:h0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 125
+    Info (12023): Found entity 1: cntr_n2b File: <project>/quartus/db/cntr_n2b.tdf Line: 26
+Info (12128): Elaborating entity "cntr_n2b" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|cntr_n2b:rd_ptr_count" File: <project>/quartus/db/a_dpfifo_3o41.tdf Line: 43
+Info (12128): Elaborating entity "fiftyfivenm_adcblock_top_wrapper" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_modular_adc_control.v Line: 152
+Info (12128): Elaborating entity "chsel_code_converter_sw_to_hw" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst|chsel_code_converter_sw_to_hw:decoder" File: <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 173
+Info (12128): Elaborating entity "fiftyfivenm_adcblock_primitive_wrapper" for hierarchy "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|fiftyfivenm_adcblock_top_wrapper:adc_inst|fiftyfivenm_adcblock_primitive_wrapper:adcblock_instance" File: <project>/quartus/adc_qsys/synthesis/submodules/fiftyfivenm_adcblock_top_wrapper.v Line: 191
+Info (12128): Elaborating entity "altera_reset_controller" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller" File: <project>/quartus/adc_qsys/synthesis/adc_qsys.v Line: 105
+Info (12128): Elaborating entity "altera_reset_synchronizer" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller|altera_reset_synchronizer:alt_rst_sync_uq1" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 208
+Info (12128): Elaborating entity "altera_reset_synchronizer" for hierarchy "adc_qsys:u_adc|altera_reset_controller:rst_controller|altera_reset_synchronizer:alt_rst_req_sync_uq1" File: <project>/quartus/adc_qsys/synthesis/submodules/altera_reset_controller.v Line: 220
+Info (12128): Elaborating entity "air_hockey_core" for hierarchy "air_hockey_core:u_core" File: <project>/rtl/de10_lite_top.v Line: 114
+Info (12128): Elaborating entity "game_fsm" for hierarchy "air_hockey_core:u_core|game_fsm:u_game" File: <project>/rtl/air_hockey_core.v Line: 30
+Info (12128): Elaborating entity "scoreboard" for hierarchy "air_hockey_core:u_core|scoreboard:u_scores" File: <project>/rtl/air_hockey_core.v Line: 35
+Info (12128): Elaborating entity "goal_effect" for hierarchy "air_hockey_core:u_core|goal_effect:u_goal_effect" File: <project>/rtl/air_hockey_core.v Line: 40
+Info (12128): Elaborating entity "joystick_paddle" for hierarchy "air_hockey_core:u_core|joystick_paddle:u_player" File: <project>/rtl/air_hockey_core.v Line: 47
+Info (12128): Elaborating entity "opponent_fsm" for hierarchy "air_hockey_core:u_core|opponent_fsm:u_cpu" File: <project>/rtl/air_hockey_core.v Line: 53
+Info (12128): Elaborating entity "puck_physics" for hierarchy "air_hockey_core:u_core|puck_physics:u_puck" File: <project>/rtl/air_hockey_core.v Line: 60
+Info (12128): Elaborating entity "paddle_hit" for hierarchy "air_hockey_core:u_core|puck_physics:u_puck|paddle_hit:u_player_hit" File: <project>/rtl/puck_physics.v Line: 32
+Info (12128): Elaborating entity "vga_renderer" for hierarchy "vga_renderer:u_renderer" File: <project>/rtl/de10_lite_top.v Line: 122
+Info (12128): Elaborating entity "vga_text" for hierarchy "vga_renderer:u_renderer|vga_text:u_title" File: <project>/rtl/vga_renderer.v Line: 28
+Warning (10230): Verilog HDL assignment warning at vga_text.v(9): truncated value with size 32 to match size of target (10) File: <project>/rtl/vga_text.v Line: 9
+Warning (10230): Verilog HDL assignment warning at vga_text.v(10): truncated value with size 32 to match size of target (10) File: <project>/rtl/vga_text.v Line: 10
+Warning (10230): Verilog HDL assignment warning at vga_text.v(11): truncated value with size 10 to match size of target (5) File: <project>/rtl/vga_text.v Line: 11
+Warning (10230): Verilog HDL assignment warning at vga_text.v(12): truncated value with size 10 to match size of target (4) File: <project>/rtl/vga_text.v Line: 12
+Warning (10230): Verilog HDL assignment warning at vga_text.v(13): truncated value with size 10 to match size of target (3) File: <project>/rtl/vga_text.v Line: 13
+Info (10264): Verilog HDL Case Statement information at vga_text.v(72): all case item expressions in this case statement are onehot File: <project>/rtl/vga_text.v Line: 72
+Info (12128): Elaborating entity "vga_text" for hierarchy "vga_renderer:u_renderer|vga_text:u_subtitle" File: <project>/rtl/vga_renderer.v Line: 31
+Warning (10230): Verilog HDL assignment warning at vga_text.v(9): truncated value with size 32 to match size of target (10) File: <project>/rtl/vga_text.v Line: 9
+Warning (10230): Verilog HDL assignment warning at vga_text.v(10): truncated value with size 32 to match size of target (10) File: <project>/rtl/vga_text.v Line: 10
+Warning (10230): Verilog HDL assignment warning at vga_text.v(11): truncated value with size 10 to match size of target (5) File: <project>/rtl/vga_text.v Line: 11
+Warning (10230): Verilog HDL assignment warning at vga_text.v(12): truncated value with size 10 to match size of target (4) File: <project>/rtl/vga_text.v Line: 12
+Warning (10230): Verilog HDL assignment warning at vga_text.v(13): truncated value with size 10 to match size of target (3) File: <project>/rtl/vga_text.v Line: 13
+Info (10264): Verilog HDL Case Statement information at vga_text.v(72): all case item expressions in this case statement are onehot File: <project>/rtl/vga_text.v Line: 72
+Info (12128): Elaborating entity "hex7seg" for hierarchy "hex7seg:h0" File: <project>/rtl/de10_lite_top.v Line: 125
 Warning (14284): Synthesized away the following node(s):
     Warning (14285): Synthesized away the following RAM node(s):
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[0]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 40
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[1]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 70
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[2]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 100
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[3]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 130
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[4]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 160
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[5]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 190
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[6]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 220
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[7]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 250
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[8]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 280
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[9]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 310
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[10]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 340
-        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[11]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/altsyncram_rqn1.tdf Line: 370
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[0]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 40
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[1]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 70
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[2]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 100
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[3]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 130
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[4]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 160
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[5]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 190
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[6]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 220
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[7]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 250
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[8]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 280
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[9]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 310
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[10]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 340
+        Warning (14320): Synthesized away node "adc_qsys:u_adc|adc_qsys_modular_adc_0:modular_adc_0|altera_modular_adc_control:control_internal|altera_modular_adc_control_fsm:u_control_fsm|altera_modular_adc_control_avrg_fifo:ts_avrg_fifo|scfifo:scfifo_component|scfifo_ds61:auto_generated|a_dpfifo_3o41:dpfifo|altsyncram_rqn1:FIFOram|q_b[11]" File: <project>/quartus/db/altsyncram_rqn1.tdf Line: 370
 Info (278001): Inferred 5 megafunctions from design logic
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 11
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Mod0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div1" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_subtitle|Div2" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
-    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div2" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
-Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 11
-Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div0" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 11
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div0" File: <project>/rtl/vga_text.v Line: 11
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Mod0" File: <project>/rtl/vga_text.v Line: 12
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div1" File: <project>/rtl/vga_text.v Line: 12
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_subtitle|Div2" File: <project>/rtl/vga_text.v Line: 13
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "vga_renderer:u_renderer|vga_text:u_title|Div2" File: <project>/rtl/vga_text.v Line: 13
+Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div0" File: <project>/rtl/vga_text.v Line: 11
+Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div0" with the following parameter: File: <project>/rtl/vga_text.v Line: 11
     Info (12134): Parameter "LPM_WIDTHN" = "10"
     Info (12134): Parameter "LPM_WIDTHD" = "5"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_jtl.tdf
-    Info (12023): Found entity 1: lpm_divide_jtl File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_jtl.tdf Line: 25
+    Info (12023): Found entity 1: lpm_divide_jtl File: <project>/quartus/db/lpm_divide_jtl.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_llh.tdf
-    Info (12023): Found entity 1: sign_div_unsign_llh File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_llh.tdf Line: 25
+    Info (12023): Found entity 1: sign_div_unsign_llh File: <project>/quartus/db/sign_div_unsign_llh.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_khe.tdf
-    Info (12023): Found entity 1: alt_u_div_khe File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_khe.tdf Line: 27
+    Info (12023): Found entity 1: alt_u_div_khe File: <project>/quartus/db/alt_u_div_khe.tdf Line: 27
 Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_t3c.tdf
-    Info (12023): Found entity 1: add_sub_t3c File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/add_sub_t3c.tdf Line: 23
+    Info (12023): Found entity 1: add_sub_t3c File: <project>/quartus/db/add_sub_t3c.tdf Line: 23
 Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_u3c.tdf
-    Info (12023): Found entity 1: add_sub_u3c File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/add_sub_u3c.tdf Line: 23
-Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Mod0" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Mod0" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
+    Info (12023): Found entity 1: add_sub_u3c File: <project>/quartus/db/add_sub_u3c.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Mod0" File: <project>/rtl/vga_text.v Line: 12
+Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Mod0" with the following parameter: File: <project>/rtl/vga_text.v Line: 12
     Info (12134): Parameter "LPM_WIDTHN" = "10"
     Info (12134): Parameter "LPM_WIDTHD" = "5"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_mll.tdf
-    Info (12023): Found entity 1: lpm_divide_mll File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_mll.tdf Line: 25
-Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div1" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
-Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div1" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 12
+    Info (12023): Found entity 1: lpm_divide_mll File: <project>/quartus/db/lpm_divide_mll.tdf Line: 25
+Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div1" File: <project>/rtl/vga_text.v Line: 12
+Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_title|lpm_divide:Div1" with the following parameter: File: <project>/rtl/vga_text.v Line: 12
     Info (12134): Parameter "LPM_WIDTHN" = "5"
     Info (12134): Parameter "LPM_WIDTHD" = "2"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_4sl.tdf
-    Info (12023): Found entity 1: lpm_divide_4sl File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_4sl.tdf Line: 25
+    Info (12023): Found entity 1: lpm_divide_4sl File: <project>/quartus/db/lpm_divide_4sl.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_6kh.tdf
-    Info (12023): Found entity 1: sign_div_unsign_6kh File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_6kh.tdf Line: 25
+    Info (12023): Found entity 1: sign_div_unsign_6kh File: <project>/quartus/db/sign_div_unsign_6kh.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_mee.tdf
-    Info (12023): Found entity 1: alt_u_div_mee File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_mee.tdf Line: 27
-Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_subtitle|lpm_divide:Div2" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
-Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_subtitle|lpm_divide:Div2" with the following parameter: File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/vga_text.v Line: 13
+    Info (12023): Found entity 1: alt_u_div_mee File: <project>/quartus/db/alt_u_div_mee.tdf Line: 27
+Info (12130): Elaborated megafunction instantiation "vga_renderer:u_renderer|vga_text:u_subtitle|lpm_divide:Div2" File: <project>/rtl/vga_text.v Line: 13
+Info (12133): Instantiated megafunction "vga_renderer:u_renderer|vga_text:u_subtitle|lpm_divide:Div2" with the following parameter: File: <project>/rtl/vga_text.v Line: 13
     Info (12134): Parameter "LPM_WIDTHN" = "10"
     Info (12134): Parameter "LPM_WIDTHD" = "2"
     Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
     Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
 Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_gtl.tdf
-    Info (12023): Found entity 1: lpm_divide_gtl File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/lpm_divide_gtl.tdf Line: 25
+    Info (12023): Found entity 1: lpm_divide_gtl File: <project>/quartus/db/lpm_divide_gtl.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_ilh.tdf
-    Info (12023): Found entity 1: sign_div_unsign_ilh File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/sign_div_unsign_ilh.tdf Line: 25
+    Info (12023): Found entity 1: sign_div_unsign_ilh File: <project>/quartus/db/sign_div_unsign_ilh.tdf Line: 25
 Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_ehe.tdf
-    Info (12023): Found entity 1: alt_u_div_ehe File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/alt_u_div_ehe.tdf Line: 27
-Info (13000): Registers with preset signals will power-up high File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/adc_capture.v Line: 60
+    Info (12023): Found entity 1: alt_u_div_ehe File: <project>/quartus/db/alt_u_div_ehe.tdf Line: 27
+Info (13000): Registers with preset signals will power-up high File: <project>/rtl/adc_capture.v Line: 60
 Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "HEX0[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX1[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX2[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX3[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[0]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[1]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[2]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[3]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[4]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[5]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[6]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX4[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
-    Warning (13410): Pin "HEX5[7]" is stuck at VCC File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX0[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX1[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX2[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX3[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[0]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[1]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[2]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[3]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[4]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[5]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[6]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX4[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
+    Warning (13410): Pin "HEX5[7]" is stuck at VCC File: <project>/rtl/de10_lite_top.v Line: 10
 Info (286030): Timing-Driven Synthesis is running
 Info (17049): 49 registers lost all their fanouts during netlist optimizations.
 Info (17016): Found the following redundant logic cells in design
-    Info (17048): Logic cell "air_hockey_core:u_core|puck_physics:u_puck|paddle_hit:u_player_hit|dx[0]~6" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/puck_physics.v Line: 114
-Info (144001): Generated suppressed messages file C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.map.smsg
+    Info (17048): Logic cell "air_hockey_core:u_core|puck_physics:u_puck|paddle_hit:u_player_hit|dx[0]~6" File: <project>/rtl/puck_physics.v Line: 114
+Info (144001): Generated suppressed messages file <project>/quartus/air_hockey.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
 Warning (21074): Design contains 4 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "SW[2]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Warning (15610): No output dependent on input pin "SW[3]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Warning (15610): No output dependent on input pin "SW[4]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Warning (15610): No output dependent on input pin "SW[5]" File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
+    Warning (15610): No output dependent on input pin "SW[2]" File: <project>/rtl/de10_lite_top.v Line: 7
+    Warning (15610): No output dependent on input pin "SW[3]" File: <project>/rtl/de10_lite_top.v Line: 7
+    Warning (15610): No output dependent on input pin "SW[4]" File: <project>/rtl/de10_lite_top.v Line: 7
+    Warning (15610): No output dependent on input pin "SW[5]" File: <project>/rtl/de10_lite_top.v Line: 7
 Info (21057): Implemented 2612 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 15 input pins
     Info (21059): Implemented 72 output pins
@@ -2008,6 +2008,6 @@ Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 46 warnings
 +------------------------------------------+
 ; Analysis & Synthesis Suppressed Messages ;
 +------------------------------------------+
-The suppressed messages can be found in C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.map.smsg.
+The suppressed messages can be found in <project>/quartus/air_hockey.map.smsg.
 
 

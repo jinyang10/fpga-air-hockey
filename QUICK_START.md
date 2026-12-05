@@ -5,7 +5,7 @@ versions will offer to convert it, click Yes).
 
 ## Part A: test the game now (no IP, about 10 minutes)
 
-1. Unzip somewhere with **no spaces** in the path (for example `C:\eecs3216\`).
+1. Unzip somewhere with **no spaces** in the path (for example `C:\fpga-air-hockey\`).
 2. Quartus: **File > Open Project** > `quartus/air_hockey.qpf`.
 3. In the toolbar revision drop-down (next to the project name), choose **air_hockey_demo**.
 4. **Processing > Start Compilation** (Ctrl+L). Wait for the green check.

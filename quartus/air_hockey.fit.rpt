@@ -205,7 +205,7 @@ on the Quartus Prime software download page.
 +--------------+
 ; Pin-Out File ;
 +--------------+
-The pin-out file can be found in C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.pin.
+The pin-out file can be found in <project>/quartus/air_hockey.pin.
 
 
 +----------------------------------------------------------------------+
@@ -2125,8 +2125,8 @@ Info (20030): Parallel compilation is enabled and will use 6 of the 6 processors
 Info (119006): Selected device 10M50DAF484C7G for design "air_hockey"
 Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
 Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
-Info (15535): Implemented PLL "adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|pll1" as MAX 10 PLL type File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/adc_pll_altpll.v Line: 51
-    Info (15099): Implementing clock multiplication of 1, clock division of 1, and phase shift of 0 degrees (0 ps) for adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|wire_pll1_clk[0] port File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/adc_pll_altpll.v Line: 51
+Info (15535): Implemented PLL "adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|pll1" as MAX 10 PLL type File: <project>/quartus/db/adc_pll_altpll.v Line: 51
+    Info (15099): Implementing clock multiplication of 1, clock division of 1, and phase shift of 0 degrees (0 ps) for adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|wire_pll1_clk[0] port File: <project>/quartus/db/adc_pll_altpll.v Line: 51
 Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
 Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
 Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
@@ -2193,12 +2193,12 @@ Info (332111): Found 3 clocks
     Info (332111):  100.000        adc10
     Info (332111):   20.000        clk50
     Info (332111):  100.000 u_adc_pll|altpll_component|auto_generated|pll1|clk[0]
-Info (176353): Automatically promoted node MAX10_CLK1_50~input (placed in PIN P11 (CLK7p, DIFFIO_TX_RX_B20p, DIFFOUT_B20p, High_Speed)) File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 4
+Info (176353): Automatically promoted node MAX10_CLK1_50~input (placed in PIN P11 (CLK7p, DIFFIO_TX_RX_B20p, DIFFOUT_B20p, High_Speed)) File: <project>/rtl/de10_lite_top.v Line: 4
     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G19
 Info (176233): Starting register packing
 Info (176235): Finished register packing
     Extra Info (176219): No registers were packed into other blocks
-Warning (15058): PLL "adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|pll1" is in normal or source synchronous mode with output clock "compensate_clock" set to clk[0] that is not fully compensated because it feeds an output pin -- only PLLs in zero delay buffer mode can fully compensate output pins File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/db/adc_pll_altpll.v Line: 51
+Warning (15058): PLL "adc_pll:u_adc_pll|altpll:altpll_component|adc_pll_altpll:auto_generated|pll1" is in normal or source synchronous mode with output clock "compensate_clock" set to clk[0] that is not fully compensated because it feeds an output pin -- only PLLs in zero delay buffer mode can fully compensate output pins File: <project>/quartus/db/adc_pll_altpll.v Line: 51
 Info (171121): Fitter preparation operations ending: elapsed time is 00:00:03
 Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
 Info (170189): Fitter placement preparation operations beginning
@@ -2220,22 +2220,22 @@ Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:05
 Warning (169177): 15 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing MAX 10 Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
-    Info (169178): Pin SW[2] uses I/O standard 3.3-V LVTTL at D12 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[3] uses I/O standard 3.3-V LVTTL at C12 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[4] uses I/O standard 3.3-V LVTTL at A12 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[5] uses I/O standard 3.3-V LVTTL at B12 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[8] uses I/O standard 3.3-V LVTTL at B14 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[9] uses I/O standard 3.3-V LVTTL at F15 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin MAX10_CLK1_50 uses I/O standard 3.3-V LVTTL at P11 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 4
-    Info (169178): Pin KEY[0] uses I/O standard 3.3-V LVTTL at B8 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 6
-    Info (169178): Pin SW[7] uses I/O standard 3.3-V LVTTL at A14 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[6] uses I/O standard 3.3-V LVTTL at A13 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[1] uses I/O standard 3.3-V LVTTL at C11 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin SW[0] uses I/O standard 3.3-V LVTTL at C10 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 7
-    Info (169178): Pin KEY[1] uses I/O standard 3.3-V LVTTL at A7 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 6
-    Info (169178): Pin ARDUINO_IO[0] uses I/O standard 3.3-V LVTTL at AB5 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 8
-    Info (169178): Pin ADC_CLK_10 uses I/O standard 3.3-V LVTTL at N5 File: C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/rtl/de10_lite_top.v Line: 5
-Info (144001): Generated suppressed messages file C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.fit.smsg
+    Info (169178): Pin SW[2] uses I/O standard 3.3-V LVTTL at D12 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[3] uses I/O standard 3.3-V LVTTL at C12 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[4] uses I/O standard 3.3-V LVTTL at A12 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[5] uses I/O standard 3.3-V LVTTL at B12 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[8] uses I/O standard 3.3-V LVTTL at B14 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[9] uses I/O standard 3.3-V LVTTL at F15 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin MAX10_CLK1_50 uses I/O standard 3.3-V LVTTL at P11 File: <project>/rtl/de10_lite_top.v Line: 4
+    Info (169178): Pin KEY[0] uses I/O standard 3.3-V LVTTL at B8 File: <project>/rtl/de10_lite_top.v Line: 6
+    Info (169178): Pin SW[7] uses I/O standard 3.3-V LVTTL at A14 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[6] uses I/O standard 3.3-V LVTTL at A13 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[1] uses I/O standard 3.3-V LVTTL at C11 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin SW[0] uses I/O standard 3.3-V LVTTL at C10 File: <project>/rtl/de10_lite_top.v Line: 7
+    Info (169178): Pin KEY[1] uses I/O standard 3.3-V LVTTL at A7 File: <project>/rtl/de10_lite_top.v Line: 6
+    Info (169178): Pin ARDUINO_IO[0] uses I/O standard 3.3-V LVTTL at AB5 File: <project>/rtl/de10_lite_top.v Line: 8
+    Info (169178): Pin ADC_CLK_10 uses I/O standard 3.3-V LVTTL at N5 File: <project>/rtl/de10_lite_top.v Line: 5
+Info (144001): Generated suppressed messages file <project>/quartus/air_hockey.fit.smsg
 Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
     Info: Peak virtual memory: 5820 megabytes
     Info: Processing ended: Tue Dec  1 16:17:06 2026
@@ -2246,6 +2246,6 @@ Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
 +----------------------------+
 ; Fitter Suppressed Messages ;
 +----------------------------+
-The suppressed messages can be found in C:/Users/Peter/Documents/EECS3216_Air_Hockey_Joystick_v2/EECS3216_Air_Hockey/quartus/air_hockey.fit.smsg.
+The suppressed messages can be found in <project>/quartus/air_hockey.fit.smsg.
 
 

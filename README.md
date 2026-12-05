@@ -2,7 +2,7 @@
 
 A real-time, single-player air hockey game written in Verilog for the Terasic DE10-Lite board (Intel MAX 10, 10M50DAF484C7G). You move your paddle with an analog thumb joystick, read through the MAX 10’s on-chip 12-bit ADC. A rule-based tracking controller drives the computer’s paddle. The game is drawn on a 640 × 480 VGA monitor, and the first to 5 goals wins.
 
-This was a four-person course project for EECS 3216 (Digital Systems Engineering) at York University, Fall 2026. The game ran on the board with the real joystick at the final demo on December 2, 2026.
+This was a four-person group project. The game ran on the board with the real joystick at the final demo on December 2, 2026.
 
 ## Results
 

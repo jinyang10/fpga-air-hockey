@@ -1,4 +1,4 @@
-# EECS 3216 Air Hockey - Terasic DE10-Lite 10M50DAF484C7G
+# FPGA Air Hockey - Terasic DE10-Lite 10M50DAF484C7G
 set_global_assignment -name FAMILY "MAX 10"
 set_global_assignment -name DEVICE 10M50DAF484C7G
 set_global_assignment -name TOP_LEVEL_ENTITY de10_lite_top

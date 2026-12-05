@@ -1,5 +1,5 @@
 Info: Starting: Create HDL design files for synthesis
-Info: qsys-generate C:\Users\Peter\Documents\EECS3216_Air_Hockey_Joystick_v2\EECS3216_Air_Hockey\quartus\adc_qsys.qsys --synthesis=VERILOG --output-directory=C:\Users\Peter\Documents\EECS3216_Air_Hockey_Joystick_v2\EECS3216_Air_Hockey\quartus\adc_qsys\synthesis --family="MAX 10" --part=10M50DAF484C7G
+Info: qsys-generate <project>\quartus\adc_qsys.qsys --synthesis=VERILOG --output-directory=<project>\quartus\adc_qsys\synthesis --family="MAX 10" --part=10M50DAF484C7G
 Progress: Loading quartus/adc_qsys.qsys
 Progress: Reading input file
 Progress: Adding clk_0 [clock_source 24.1]
